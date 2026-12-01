@@ -1,6 +1,6 @@
 {
   "name": "dsh-mcp-serpentine3d",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Connects the Serpentine3D MCP server to DeepSeek Harness so an agent can model from a prompt.",
   "license": "MIT",
   "author": "dsh-mcp-serpentine3d contributors",
