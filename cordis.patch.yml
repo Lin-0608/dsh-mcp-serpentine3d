@@ -1,0 +1,12 @@
+- insert:
+    - id: serpentine3d-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: serpentine3d
+        transport: stdio
+        command: !!js 'process.env.SERP3D_EXE || (process.platform === "win32" && process.env.LOCALAPPDATA ? process.env.LOCALAPPDATA + "/Programs/Serpentine3D/serp3d.exe" : "serp3d")'
+        args: ['--mcp']
+        toolCallTimeoutMs: 120000
+        failOnStartupError: false
+    - id: serpentine3d-skill
+      name: 'dsh-mcp-serpentine3d'

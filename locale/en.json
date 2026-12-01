@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Serpentine3D bridge",
+    "description": "Connects the Serpentine3D MCP server so the agent can model from a prompt and verify the result in the live application.",
+    "detail": "docs/DETAIL.md"
+  }
+}

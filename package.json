@@ -1,0 +1,43 @@
+{
+  "name": "dsh-mcp-serpentine3d",
+  "version": "0.1.0",
+  "description": "Connects the Serpentine3D MCP server to DeepSeek Harness so an agent can model from a prompt.",
+  "license": "MIT",
+  "author": "dsh-mcp-serpentine3d contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lin-0608/dsh-mcp-serpentine3d.git"
+  },
+  "homepage": "https://github.com/Lin-0608/dsh-mcp-serpentine3d#readme",
+  "bugs": {
+    "url": "https://github.com/Lin-0608/dsh-mcp-serpentine3d/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "mcp",
+    "serpentine3d",
+    "cad",
+    "3d-modelling",
+    "agent"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

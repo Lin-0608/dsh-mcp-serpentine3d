@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Serpentine3D 桥接",
+    "description": "连接 Serpentine3D 的 MCP 服务器，让 agent 按提示词建模，并在运行中的应用里核验结果。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
